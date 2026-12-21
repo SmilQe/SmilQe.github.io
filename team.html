@@ -6,7 +6,7 @@
   <title>Team · Jianing Quan 权佳宁</title>
   <meta name="author" content="Jianing Quan">
   <meta name="description" content="Students and team life of Jianing Quan's group at Tianjin Agricultural University.">
-  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="stylesheet.css?v=2">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230e5574'/%3E%3Cpath d='M4 12c2.5-4 7.5-5 11.5-2.5L19 7v10l-3.5-2.5C11.5 17 6.5 16 4 12z' fill='%23fff'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -44,8 +44,9 @@
        例如 Wei Liu -> images/team/wei-liu.jpg（建议正方形、≥300×300）。没有照片时自动显示姓名首字母。
     2. 新增学生：复制一个 <div class="card member"> ... </div> 块，修改姓名、首字母、年份即可。
        如需中文名，可在 <h3> 中写：Wei Liu<span class="cn">刘伟</span>
-    3. 团建 / 实验照片：放到 images/gallery/ 下，文件名与下面 <img src> 对应（activity-1.jpg、lab-1.jpg ...），
-       上传后占位框会自动变成照片；修改 <figcaption> 中的文字即可更换说明。点击照片可放大查看。
+    3. 团建 / 实验照片：原图放到 images/gallery/，再放一张宽约 960px 的缩略图到 images/gallery/thumbs/（同名），
+       然后复制一个 <figure> 块，修改图片文件名和 <figcaption> 说明文字即可。点击照片可放大查看。
+       布局：gallery feature = 第一张通栏大图 + 下方每行 3 张；gallery cols-2 = 每行 2 张。
   -->
 
   <section class="section reveal">
@@ -145,61 +146,37 @@
   <section class="section reveal" id="activities">
     <div class="section-head"><h2 class="section-title">Team Life <span class="cn">团队活动</span></h2></div>
     <p class="section-sub">Group meetings, outings and celebrations — research is more fun together.</p>
-    <div class="gallery wide-first">
-      <figure data-lightbox>
-        <img src="images/gallery/activity-1.jpg" alt="课题组合影 · Group photo" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>课题组合影 · Group photo</figcaption>
+    <div class="gallery feature">
+      <figure data-lightbox data-full="images/gallery/activity-dinner.jpg">
+        <img src="images/gallery/thumbs/activity-dinner.jpg" alt="课题组聚餐" loading="lazy">
+        <figcaption>课题组聚餐<small>Team dinner</small></figcaption>
       </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/activity-2.jpg" alt="团建活动 · Team outing" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>团建活动 · Team outing</figcaption>
+      <figure data-lightbox data-full="images/gallery/activity-award-2026.jpg">
+        <img src="images/gallery/thumbs/activity-award-2026.jpg" alt="第四届全国高校智慧渔业设计大赛研究生组二等奖" loading="lazy">
+        <figcaption>智慧渔业设计大赛 · 研究生组二等奖<small>National Smart Fishery Design Competition, 2026</small></figcaption>
       </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/activity-3.jpg" alt="组会讨论 · Group meeting" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>组会讨论 · Group meeting</figcaption>
+      <figure data-lightbox data-full="images/gallery/activity-graduation.jpg">
+        <img src="images/gallery/thumbs/activity-graduation.jpg" alt="毕业季合影" loading="lazy">
+        <figcaption>毕业季合影<small>Graduation day</small></figcaption>
       </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/activity-4.jpg" alt="节日聚餐 · Holiday dinner" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>节日聚餐 · Holiday dinner</figcaption>
-      </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/activity-5.jpg" alt="学术会议 · Conference" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>学术会议 · Conference</figcaption>
-      </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/activity-6.jpg" alt="毕业季 · Graduation" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>毕业季 · Graduation</figcaption>
+      <figure data-lightbox data-full="images/gallery/activity-gathering.jpg">
+        <img src="images/gallery/thumbs/activity-gathering.jpg" alt="课题组聚会" loading="lazy">
+        <figcaption>课题组聚会<small>Team gathering</small></figcaption>
       </figure>
     </div>
   </section>
 
   <section class="section reveal" id="lab">
     <div class="section-head"><h2 class="section-title">In the Lab &amp; Field <span class="cn">实验场景</span></h2></div>
-    <p class="section-sub">From recirculating aquaculture workshops to the GPU server — where our data and experiments come from.</p>
-    <div class="gallery wide-first">
+    <p class="section-sub">From aquaculture tanks to field tests — where our data and experiments come from.</p>
+    <div class="gallery cols-2">
+      <figure data-lightbox data-full="images/gallery/lab-fish-sampling.jpg">
+        <img src="images/gallery/thumbs/lab-fish-sampling.jpg" alt="养殖池现场实验" loading="lazy">
+        <figcaption>养殖池现场实验<small>Experiments in the aquaculture tank</small></figcaption>
+      </figure>
       <figure data-lightbox data-full="images/comp.jpg">
         <img src="images/thumbs/comp.jpg" alt="鱼苗自动计数装置现场试验" onerror="this.parentNode.classList.add('is-empty')">
         <figcaption>鱼苗自动计数装置现场试验<small>Field test of the fry-counting device</small></figcaption>
-      </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/lab-1.jpg" alt="养殖车间数据采集 · Data collection" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>养殖车间数据采集 · Data collection</figcaption>
-      </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/lab-2.jpg" alt="水下相机布设 · Camera setup" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>水下相机布设 · Camera setup</figcaption>
-      </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/lab-3.jpg" alt="设备调试 · Device debugging" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>设备调试 · Device debugging</figcaption>
-      </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/lab-4.jpg" alt="数据标注 · Annotation" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>数据标注 · Annotation</figcaption>
-      </figure>
-      <figure data-lightbox>
-        <img src="images/gallery/lab-5.jpg" alt="模型训练 · Model training" onerror="this.parentNode.classList.add('is-empty')">
-        <figcaption>模型训练 · Model training</figcaption>
       </figure>
     </div>
   </section>
@@ -213,6 +190,6 @@
   </div>
 </footer>
 
-<script src="site.js"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>

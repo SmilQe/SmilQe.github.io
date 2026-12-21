@@ -443,3 +443,16 @@ main { display: block; }
   .stat b { font-size: 22px; }
   .hero .eyebrow { font-size: 11px; letter-spacing: .04em; }
 }
+
+/* Gallery layouts: "feature" = full-width first photo + 3 per row below; "cols-2" = 2 per row */
+.gallery.feature figure:first-child { grid-column: 1 / -1; aspect-ratio: 21 / 9; }
+.gallery.cols-2 { grid-template-columns: repeat(2, 1fr); }
+.gallery figcaption small { margin-top: 2px; }
+@media (max-width: 760px) {
+  .gallery.feature { grid-template-columns: 1fr 1fr; }
+  .gallery.feature figure:first-child { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 520px) {
+  .gallery, .gallery.feature, .gallery.cols-2 { grid-template-columns: 1fr; }
+  .gallery.feature figure:first-child { grid-column: auto; aspect-ratio: 4 / 3; }
+}

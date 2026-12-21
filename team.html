@@ -1,67 +1,218 @@
-<!DOCTYPE HTML>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <titleJianing Quan</title>
-  
-  <meta name="author" content="Weidi Xie">
-  <meta name="viewport" content="width=device-width", initial-scale="1">
-  
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
-  <link rel="icon" type="image/svg+xml" href="images/icon.svg">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team · Jianing Quan 权佳宁</title>
+  <meta name="author" content="Jianing Quan">
+  <meta name="description" content="Students and team life of Jianing Quan's group at Tianjin Agricultural University.">
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230e5574'/%3E%3Cpath d='M4 12c2.5-4 7.5-5 11.5-2.5L19 7v10l-3.5-2.5C11.5 17 6.5 16 4 12z' fill='%23fff'/%3E%3C/svg%3E">
 </head>
-
 <body>
-  <table id="container">
-    <tr>
-      <td>
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-          <tr>
-            <p align="center">
-              <a href=index.html>Home</a>&nbsp/&nbsp
-              <a href=about.html>About&nbspMe</a>&nbsp/&nbsp
-              <a href=team.html>Team</a>&nbsp/&nbsp
-              <a href=projects.html>Projects</a>&nbsp/&nbsp
-              <a href=research.html>Research</a>
-            </p>
-            <hr>
-          </tr>
-        </table>
-      </td>
-    </tr>
 
-    <tr>
-        <td>
-          <br>
-          I am fortunate to work with many talented students : <br> <br>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12c2.5-4 7.5-5 11.5-2.5L19 7v10l-4.5-2.5C10.5 17 5.5 16 3 12z"/><circle cx="8" cy="11.3" r="1" fill="#0e5574"/></svg></span>
+      Jianing Quan<small>权佳宁</small>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav">
+      <a href="index.html" >Home</a>
+      <a href="about.html">About</a>
+      <a href="team.html" class="active">Team</a>
+      <a href="projects.html">Projects</a>
+      <a href="research.html">Research</a>
+    </nav>
+  </div>
+</header>
 
-            <li>Wei Liu (M.S., 2025 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Bohan Yang (B.S., 2025 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Tong Li (B.S., 2025 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Sheng Gong (B.S., 2025 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Hongcheng Sun (M.S., 2024 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Kexin Yuan (M.S., 2023 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Yizhong Song (B.S., 2024 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Can Wang (M.S., 2023 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Yu Li (M.S., 2023 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Chengpei Zheng (M.S., 2023 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Kai Huang (B.S., 2024 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Yibo ZhouShi (B.S., 2024 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-            <li>Haojie Huang (B.S., 2024 - ), Tianjin Agricultural University, Tianjin </li>
-            <br>
-        </td>
-    </tr>
-</table>
+<!-- ============ Page header ============ -->
+<section class="page-hero">
+  <div class="container">
+    <h1>Team<span class="cn">课题组</span></h1>
+    <p>Our group studies computer vision for smart aquaculture at Tianjin Agricultural University. Meet the people behind the research.</p>
+  </div>
+</section>
+
+<main class="container">
+
+  <!--
+    ===== 如何更新本页 / How to update this page =====
+    1. 学生照片：把照片放到 images/team/ 下，文件名为英文名小写并用短横线连接，
+       例如 Wei Liu -> images/team/wei-liu.jpg（建议正方形、≥300×300）。没有照片时自动显示姓名首字母。
+    2. 新增学生：复制一个 <div class="card member"> ... </div> 块，修改姓名、首字母、年份即可。
+       如需中文名，可在 <h3> 中写：Wei Liu<span class="cn">刘伟</span>
+    3. 团建 / 实验照片：放到 images/gallery/ 下，文件名与下面 <img src> 对应（activity-1.jpg、lab-1.jpg ...），
+       上传后占位框会自动变成照片；修改 <figcaption> 中的文字即可更换说明。点击照片可放大查看。
+  -->
+
+  <section class="section reveal">
+    <div class="card pi-card">
+      <img src="images/thumbs/qjn.jpg" alt="Jianing Quan">
+      <div>
+        <h3>Jianing Quan<span class="cn">权佳宁</span></h3>
+        <p>Lecturer, College of Computer and Information Engineering, Tianjin Agricultural University</p>
+        <p>天津农学院计算机与信息工程学院 · <a href="mailto:jianing_quan@tju.edu.cn">jianing_quan@tju.edu.cn</a></p>
+        <span class="tag">Principal Investigator · 指导教师</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="members">
+    <div class="section-head"><h2 class="section-title">Students <span class="cn">课题组成员</span></h2></div>
+    <p class="section-sub">I am fortunate to work with many talented students at Tianjin Agricultural University.</p>
+
+    <div class="group-label">Master Students · 硕士研究生 <span class="count">6</span></div>
+    <div class="member-grid">
+      <div class="card member">
+        <div class="avatar" data-initials="KY"><img src="images/team/kexin-yuan.jpg" alt="Kexin Yuan" onerror="this.remove()"></div>
+        <h3>Kexin Yuan</h3>
+        <span class="pill">M.S. · 2023 –</span>
+        <a class="work" href="research.html#difffish">DiffFish · The Visual Computer 2026 →</a>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="CW"><img src="images/team/can-wang.jpg" alt="Can Wang" onerror="this.remove()"></div>
+        <h3>Can Wang</h3>
+        <span class="pill">M.S. · 2023 –</span>
+        <a class="work" href="research.html#fishmae">FishMAE · Aquacultural Engineering 2026 →</a>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="YL"><img src="images/team/yu-li.jpg" alt="Yu Li" onerror="this.remove()"></div>
+        <h3>Yu Li</h3>
+        <span class="pill">M.S. · 2023 –</span>
+        <a class="work" href="research.html#aomo">AOMO-FishTracker · Aquacultural Engineering 2025 →</a>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="CZ"><img src="images/team/chengpei-zheng.jpg" alt="Chengpei Zheng" onerror="this.remove()"></div>
+        <h3>Chengpei Zheng</h3>
+        <span class="pill">M.S. · 2023 –</span>
+        <a class="work" href="research.html#channel-shuffle">Fish body-size 3D reconstruction · Aquaculture International 2026 →</a>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="HS"><img src="images/team/hongcheng-sun.jpg" alt="Hongcheng Sun" onerror="this.remove()"></div>
+        <h3>Hongcheng Sun</h3>
+        <span class="pill">M.S. · 2024 –</span>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="WL"><img src="images/team/wei-liu.jpg" alt="Wei Liu" onerror="this.remove()"></div>
+        <h3>Wei Liu</h3>
+        <span class="pill">M.S. · 2025 –</span>
+      </div>
+    </div>
+
+    <div class="group-label">Undergraduate Students · 本科生 <span class="count">7</span></div>
+    <div class="member-grid">
+      <div class="card member">
+        <div class="avatar" data-initials="YS"><img src="images/team/yizhong-song.jpg" alt="Yizhong Song" onerror="this.remove()"></div>
+        <h3>Yizhong Song</h3>
+        <span class="pill">B.S. · 2024 –</span>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="KH"><img src="images/team/kai-huang.jpg" alt="Kai Huang" onerror="this.remove()"></div>
+        <h3>Kai Huang</h3>
+        <span class="pill">B.S. · 2024 –</span>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="YZ"><img src="images/team/yibo-zhoushi.jpg" alt="Yibo ZhouShi" onerror="this.remove()"></div>
+        <h3>Yibo ZhouShi</h3>
+        <span class="pill">B.S. · 2024 –</span>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="HH"><img src="images/team/haojie-huang.jpg" alt="Haojie Huang" onerror="this.remove()"></div>
+        <h3>Haojie Huang</h3>
+        <span class="pill">B.S. · 2024 –</span>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="BY"><img src="images/team/bohan-yang.jpg" alt="Bohan Yang" onerror="this.remove()"></div>
+        <h3>Bohan Yang</h3>
+        <span class="pill">B.S. · 2025 –</span>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="TL"><img src="images/team/tong-li.jpg" alt="Tong Li" onerror="this.remove()"></div>
+        <h3>Tong Li</h3>
+        <span class="pill">B.S. · 2025 –</span>
+      </div>
+      <div class="card member">
+        <div class="avatar" data-initials="SG"><img src="images/team/sheng-gong.jpg" alt="Sheng Gong" onerror="this.remove()"></div>
+        <h3>Sheng Gong</h3>
+        <span class="pill">B.S. · 2025 –</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="activities">
+    <div class="section-head"><h2 class="section-title">Team Life <span class="cn">团队活动</span></h2></div>
+    <p class="section-sub">Group meetings, outings and celebrations — research is more fun together.</p>
+    <div class="gallery wide-first">
+      <figure data-lightbox>
+        <img src="images/gallery/activity-1.jpg" alt="课题组合影 · Group photo" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>课题组合影 · Group photo</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/activity-2.jpg" alt="团建活动 · Team outing" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>团建活动 · Team outing</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/activity-3.jpg" alt="组会讨论 · Group meeting" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>组会讨论 · Group meeting</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/activity-4.jpg" alt="节日聚餐 · Holiday dinner" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>节日聚餐 · Holiday dinner</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/activity-5.jpg" alt="学术会议 · Conference" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>学术会议 · Conference</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/activity-6.jpg" alt="毕业季 · Graduation" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>毕业季 · Graduation</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section reveal" id="lab">
+    <div class="section-head"><h2 class="section-title">In the Lab &amp; Field <span class="cn">实验场景</span></h2></div>
+    <p class="section-sub">From recirculating aquaculture workshops to the GPU server — where our data and experiments come from.</p>
+    <div class="gallery wide-first">
+      <figure data-lightbox data-full="images/comp.jpg">
+        <img src="images/thumbs/comp.jpg" alt="鱼苗自动计数装置现场试验" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>鱼苗自动计数装置现场试验<small>Field test of the fry-counting device</small></figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/lab-1.jpg" alt="养殖车间数据采集 · Data collection" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>养殖车间数据采集 · Data collection</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/lab-2.jpg" alt="水下相机布设 · Camera setup" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>水下相机布设 · Camera setup</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/lab-3.jpg" alt="设备调试 · Device debugging" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>设备调试 · Device debugging</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/lab-4.jpg" alt="数据标注 · Annotation" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>数据标注 · Annotation</figcaption>
+      </figure>
+      <figure data-lightbox>
+        <img src="images/gallery/lab-5.jpg" alt="模型训练 · Model training" onerror="this.parentNode.classList.add('is-empty')">
+        <figcaption>模型训练 · Model training</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© 2026 Jianing Quan · Tianjin Agricultural University</span>
+    <span>Based on a template by <a href="https://weidixie.github.io/">Weidi Xie</a> and <a href="https://jonbarron.info">Jon Barron</a></span>
+  </div>
+</footer>
+
+<script src="site.js"></script>
 </body>
-
 </html>
